@@ -1,0 +1,72 @@
+body {
+  margin: 0;
+  background-color: #0a0416;
+  color: #ffffff;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  overflow-x: hidden;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+/* Premium Video.js Custom Theme Overrides */
+.video-js {
+  font-family: inherit;
+  border-radius: 12px;
+  background-color: #000000;
+}
+
+/* Customize the Big Play Button */
+.video-js .vjs-big-play-button {
+  background: rgba(124, 58, 237, 0.4) !important; /* Tailwind's violet-600 */
+  backdrop-filter: blur(8px);
+  border: 2px solid rgba(139, 92, 246, 0.6) !important;
+  border-radius: 50% !important;
+  width: 70px !important;
+  height: 70px !important;
+  line-height: 66px !important;
+  margin-top: -35px !important;
+  margin-left: -35px !important;
+  box-shadow: 0 0 25px rgba(139, 92, 246, 0.5) !important;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+}
+
+.video-js:hover .vjs-big-play-button,
+.video-js .vjs-big-play-button:focus {
+  background: rgba(124, 58, 237, 0.8) !important;
+  border-color: rgba(167, 139, 250, 1) !important;
+  transform: scale(1.1);
+  box-shadow: 0 0 35px rgba(139, 92, 246, 0.8) !important;
+}
+
+/* Custom Control Bar styling */
+.video-js .vjs-control-bar {
+  background-color: rgba(15, 6, 31, 0.85) !important;
+  backdrop-filter: blur(12px);
+  border-bottom-left-radius: 12px;
+  border-bottom-right-radius: 12px;
+  height: 48px !important;
+}
+
+/* Custom progress bar look */
+.video-js .vjs-play-progress {
+  background-color: rgb(139, 92, 246) !important; /* purple-500 */
+}
+
+.video-js .vjs-slider {
+  background-color: rgba(255, 255, 255, 0.15) !important;
+}
+
+.video-js .vjs-load-progress {
+  background: rgba(255, 255, 255, 0.25) !important;
+}
+
+.video-js .vjs-time-control {
+  line-height: 48px !important;
+}
+
+.video-js .vjs-icon-placeholder:before {
+  line-height: 48px !important;
+}
+
